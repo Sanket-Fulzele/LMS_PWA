@@ -1,0 +1,93 @@
+/* DriverView.css */
+.driver-view-container {
+    max-width: 1200px;
+}
+
+.driver-view-card {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.driver-view-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+
+.driver-avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #e9ecef;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #495057;
+}
+
+.status-badge {
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+}
+
+.document-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1rem;
+}
+
+.document-card {
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    background: #f8f9fa;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+.document-card:hover {
+    background: #e9ecef;
+    transform: translateY(-2px);
+}
+
+.document-icon {
+    margin-right: 1rem;
+    font-size: 1.5rem;
+}
+
+.document-info {
+    flex-grow: 1;
+    overflow: hidden;
+}
+
+.document-name {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-weight: 500;
+}
+
+.view-btn {
+    white-space: nowrap;
+}
+
+.back-button {
+    transition: all 0.2s ease;
+}
+
+.back-button:hover {
+    transform: translateX(-4px);
+}
+
+/* Animation */
+.animate__animated {
+    animation-duration: 0.5s;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.animate__fadeIn {
+    animation-name: fadeIn;
+}

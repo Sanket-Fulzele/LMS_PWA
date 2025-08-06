@@ -1,0 +1,32 @@
+.signup-page {
+    min-height: 100vh;
+}
+
+.signup-card {
+    border-radius: 15px;
+    overflow: hidden;
+    border: none;
+}
+
+.custom-input:focus {
+    border-color: #667eea !important;
+    box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25) !important;
+}
+
+.signup-button:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+    transition: all 0.3s ease;
+}
+#phone{
+    border:1px solid rgb(226, 232, 240) !important;
+}
+#username{
+    border:1px solid rgb(226, 232, 240) !important;
+}
+#email{
+    border:1px solid rgb(226, 232, 240) !important;
+}
+#role{
+    border:1px solid rgb(226, 232, 240) !important;
+}

@@ -1,0 +1,44 @@
+.login-page {
+  min-height: 100vh;
+}
+
+.login-card {
+  border-radius: 15px;
+  overflow: hidden;
+  border: none;
+}
+
+.login-icon-container {
+  transition: transform 0.3s ease;
+}
+
+.login-icon-container:hover {
+  transform: scale(1.05);
+}
+
+.login-button {
+  transition: all 0.3s ease;
+}
+
+.login-button:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(102, 126, 234, 0.2);
+}
+
+.form-control:focus {
+  border-color: #667eea !important;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25) !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+  .login-card {
+    margin: 0 15px;
+  }
+  
+  .login-icon-container {
+    width: 60px !important;
+    height: 60px !important;
+  }
+}

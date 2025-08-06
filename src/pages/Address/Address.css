@@ -1,0 +1,12 @@
+.accordion-button {
+  background-color: white !important;
+}
+
+.mb-90 {
+  margin-bottom: 90px !important;
+}
+
+.mb-60.border-1.shadow-sm.accordion-item {
+  margin-bottom: 30px !important;
+  /* background: yellow !important; */
+}

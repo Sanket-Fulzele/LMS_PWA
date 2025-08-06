@@ -1,0 +1,187 @@
+/* Add these styles to your RoleList.css file */
+
+.role-list-container {
+  max-width: 1200px;
+}
+
+.back-button {
+  border: none !important;
+}
+
+.back-button:hover {
+  background-color: transparent !important;
+  border: none !important;
+}
+
+/* .back-button {
+  transition: all 0.2s ease;
+  border: 1px solid #dee2e6;
+}
+
+.back-button:hover {
+  transform: translateX(-3px);
+  background-color: #f8f9fa;
+} */
+
+/* .add-role-button {
+  transition: all 0.2s ease;
+}
+
+.add-role-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+} */
+
+.card {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.table {
+  margin-bottom: 0;
+}
+
+.table thead th {
+  border-bottom-width: 1px;
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.5px;
+  color: #6c757d;
+}
+
+.role-item td {
+  vertical-align: middle;
+  padding-top: 0.3rem;
+  padding-bottom: 0.3rem;
+  border-color: #f8f9fa;
+}
+
+.role-item:hover td {
+  background-color: #f8f9fa;
+}
+
+/* .role-badge {
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+} */
+
+.action-button {
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  /* border-radius: 50%; */
+  transition: all 0.2s ease;
+}
+
+.action-button:hover {
+  transform: scale(1.1);
+}
+
+.empty-state {
+  padding: 3rem 1rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .table-responsive {
+    border: 0;
+  }
+
+  .table thead {
+    display: none;
+  }
+
+  .table tr {
+    display: block;
+    margin-bottom: 1rem;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+  }
+
+  .table td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #f8f9fa;
+  }
+
+  .table td::before {
+    content: attr(data-label);
+    font-weight: 500;
+    margin-right: 1rem;
+    color: #6c757d;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+  }
+
+  .table td:last-child {
+    border-bottom: 0;
+  }
+
+  .role-item td {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .role-item td::before {
+    margin-bottom: 0.5rem;
+  }
+
+  .action-buttons {
+    width: 100%;
+    justify-content: flex-end !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .table-responsive {
+    border: 0;
+  }
+
+  .table thead {
+    display: none;
+  }
+
+  .table tr {
+    display: block;
+    margin-bottom: 1rem;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+  }
+
+  .table td {
+    display: flex;
+    flex-direction: column; /* Stack label & value */
+    align-items: flex-start !important; /* Force left alignment */
+    text-align: left !important;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #f8f9fa;
+  }
+
+  .table td::before {
+    content: attr(data-label);
+    font-weight: 500;
+    color: #6c757d;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    margin-bottom: 0.3rem;
+  }
+
+  .table td:last-child {
+    border-bottom: 0;
+  }
+
+  /* Action buttons left-aligned on mobile */
+  .role-item td:last-child .d-flex {
+    justify-content: flex-start !important;
+    gap: 0.5rem;
+  }
+}

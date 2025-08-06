@@ -1,0 +1,219 @@
+/* Base Styles */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.app-body {
+  display: flex;
+  flex: 1;
+  position: relative;
+}
+.app-content.content-open {
+  background: linear-gradient(to bottom,  #f7f6fd,#e6e7ec);
+}
+/* Sidebar Styles */
+.app-sidebar {
+  width: 250px;
+  background: linear-gradient(180deg, #4d4d4d 0%, #161616 100%);
+  color: white;
+  transition: all 0.3s ease;
+  /*overflow-y: auto;
+  */
+  position: fixed;
+  height: calc(100vh - 56px);
+  z-index: 1000;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+    opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  opacity: 1;
+}
+
+.app-sidebar.closed {
+  width: 0px;
+  opacity: 0;
+  pointer-events: none;
+  /* display: none;
+  overflow: hidden; */
+}
+
+.app-sidebar .sidebar-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 10px;
+}
+
+.user-avatar img {
+  object-fit: cover;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.sidebar-parent {
+  cursor: pointer;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+  margin-bottom: 4px;
+}
+
+.sidebar-parent:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-parent.active-parent {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.sidebar-icon {
+  opacity: 0.8;
+  transition: opacity 0.2s ease;
+}
+
+.sidebar-parent:hover .sidebar-icon {
+  opacity: 1;
+}
+
+.sidebar-children {
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+  padding-left: 20px;
+}
+
+.sidebar-child {
+  color: rgba(255, 255, 255, 0.7);
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.sidebar-child:hover {
+  color: white;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-child.active-child {
+  color: white;
+  background-color: rgba(255, 255, 255, 0.15);
+  font-weight: 500;
+}
+
+/* Main Content Styles */
+.app-content {
+  flex: 1;
+  margin-left: 250px;
+  transition: margin-left 0.3s ease;
+  min-height: calc(100vh - 56px);
+}
+
+.app-content.content-closed {
+  margin-left: 0px;
+}
+
+/*********** Footer Styles start *************/
+.app-footer {
+  background-color: white;
+}
+
+.app-footer {
+  transition: margin-left 0.3s ease;
+  margin-left: 250px;
+}
+
+.app-footer.sidebar-closed {
+  margin-left: 0;
+}
+
+@media (max-width: 992px) {
+  .app-footer,
+  .app-footer.sidebar-closed {
+    margin-left: 0 !important;
+  }
+}
+
+/******************** Footer End *****************/
+
+/* Scrollbar Styles */
+.app-sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.app-sidebar::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 3px;
+}
+
+.app-sidebar::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+
+/* Closed Sidebar Styles */
+.app-sidebar.closed .sidebar-header,
+.app-sidebar.closed .sidebar-parent span:not(.accordion-icon),
+.app-sidebar.closed .sidebar-children {
+  display: none;
+}
+
+.app-sidebar.closed .sidebar-parent {
+  display: flex;
+  justify-content: center;
+  padding: 12px 0;
+}
+
+.app-sidebar.closed .accordion-icon {
+  display: none;
+}
+
+.app-sidebar.closed .sidebar-icon {
+  font-size: 1.25rem;
+}
+
+/*********************** Sidebar Start *********************** */
+
+.sidebar {
+  /* height: calc(100vh - 120px); */
+  height: calc(100vh - 190px);
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.3) transparent;
+}
+
+/*********************** Sidebar End *********************** */
+
+/* Mobile Styles */
+@media (max-width: 992px) {
+  .app-sidebar {
+    transform: translateX(-100%);
+    z-index: 1050;
+    height: calc(100vh - 56px);
+    top: 56px;
+    opacity: 0.8;
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+      opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .app-sidebar.mobile-open {
+    transform: translateX(0);
+    opacity: 1;
+  }
+
+  .app-content {
+    margin-left: 0 !important;
+  }
+
+  .sidebar-overlay {
+    position: fixed;
+    top: 56px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1040;
+    transition: opacity 0.3s ease;
+    opacity: 1;
+    transition: opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .sidebar-overlay:not(.show) {
+    opacity: 0;
+    pointer-events: none;
+  }
+}

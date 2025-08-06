@@ -1,0 +1,186 @@
+.pickup-mobile-container {
+  /* min-height: 100vh; */
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 80px;
+}
+
+.pickup-content {
+  flex: 1 1 auto;
+  padding-top: 1rem;
+}
+
+.pickup-footer-sticky {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+
+.small-label {
+  font-size: 0.85rem;
+}
+
+.small-value {
+  font-size: 0.9rem;
+  word-break: break-word;
+}
+
+.action-buttons {
+  right: 16px;
+  z-index: 1050;
+}
+
+/* buttons  */
+
+.custom-button {
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, opacity 0.3s ease;
+  -webkit-transition: background-color 0.2s ease, opacity 0.3s ease;
+  -moz-transition: background-color 0.2s ease, opacity 0.3s ease;
+  -ms-transition: background-color 0.2s ease, opacity 0.3s ease;
+  -o-transition: background-color 0.2s ease, opacity 0.3s ease;
+}
+
+.custom-button:hover {
+  opacity: 0.8;
+}
+
+/* Cancel Button (Red) */
+.btn-cancel {
+  background-color: #dc3545;
+  color: white;
+}
+
+.btn-cancel:hover {
+  background-color: #c82333;
+}
+
+.btn-cancel:disabled {
+  background-color: #dc3545;
+  color: #ffffff;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+/* Success Button (Green) */
+.btn-success {
+  background-color: #28a745;
+  color: white;
+}
+
+.btn-success:hover {
+  background-color: #218838;
+}
+
+.btn-success:disabled {
+  background-color: #28a745;
+  color: #ffffff;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.btn-warning {
+  background-color: #f0ad4e;
+  color: white;
+}
+
+.btn-warning:hover {
+  background-color: #ec971f;
+}
+
+.btn-warning:disabled {
+  background-color: #f0ad4e;
+  color: #ffffff;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.plus-card {
+  width: 100%;
+  height: 110px;
+  background-color: #418fdd;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.plus-icon {
+  font-size: 1.5rem;
+  color: #ffffff;
+}
+
+/* .mobile-photos-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+} */
+
+.photo-card {
+  width: 100%;
+  height: 110px;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+}
+
+.photo-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mobile-remove-btn {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 20px;
+  height: 20px;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+
+
+.custom-label-container {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  font-size: 1rem;
+  font-weight: 500;
+  background-color: #f0f0f0;
+  border-left: 3px solid #0d6efd;
+}
+
+/* Optional: Make cards slightly larger on bigger screens */
+@media (min-width: 550px) {
+  .plus-card {
+    height: 100px;
+  }
+
+  .photo-card {
+    height: 100px;
+  }
+
+  .plus-icon {
+    font-size: 2rem;
+  }
+}

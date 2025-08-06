@@ -1,0 +1,127 @@
+/* VehicleList.css */
+.vehicle-list-container {
+  max-width: 1400px;
+}
+
+.add-vehicle-btn {
+  min-width: 180px;
+  font-weight: 500;
+}
+
+.filter-card {
+  border-radius: 12px;
+}
+
+.vehicle-table-card {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.vehicle-table {
+  margin-bottom: 0;
+}
+
+.vehicle-table thead th {
+  background-color: #f8f9fa;
+  border-bottom-width: 1px;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.5px;
+  color: #6c757d;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.vehicle-row td {
+  vertical-align: middle;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #f1f3f5;
+}
+
+.vehicle-row:last-child td {
+  border-bottom: none;
+}
+
+.vehicle-type-badge {
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.status-badge {
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  padding: 0.35em 0.65em;
+}
+
+.action-btn {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.action-btn:hover {
+  transform: translateY(-2px);
+}
+
+.empty-state {
+  background-color: #f8fafc;
+  border-radius: 0 0 12px 12px;
+}
+
+/* Pagination styles */
+.pagination .page-item.active .page-link {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+}
+
+.pagination .page-link {
+  color: #495057;
+  min-width: 38px;
+  text-align: center;
+  border-radius: 8px !important;
+  margin: 0 2px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .vehicle-table thead {
+    display: none;
+  }
+
+  .vehicle-table tbody tr {
+    display: block;
+    margin-bottom: 1rem;
+    border: 1px solid #f1f3f5;
+    border-radius: 8px;
+  }
+
+  .vehicle-table tbody td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #f1f3f5;
+  }
+
+  .vehicle-table tbody td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #6c757d;
+    margin-right: 1rem;
+  }
+
+  .vehicle-table tbody td:last-child {
+    border-bottom: none;
+  }
+
+  .action-buttons {
+    justify-content: center !important;
+  }
+}

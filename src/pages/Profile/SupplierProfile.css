@@ -1,0 +1,210 @@
+/* SupplierProfile.css */
+
+/* Main Container */
+.supplier-view-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header Styles */
+.supplier-view-container h2 {
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  display: flex;
+  align-items: center;
+}
+
+/* Card Styles */
+.card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.card:hover {
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.card-header {
+  background-color: #fff;
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Address Cards */
+.address-card {
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.address-card:hover {
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.1), 0 10px 10px rgba(0, 0, 0, 0.08);
+}
+
+.address-icon {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(13, 110, 253, 0.1);
+  border-radius: 50%;
+}
+
+.address-details {
+  padding: 0.5rem 0;
+}
+
+.address-details p {
+  margin-bottom: 0.25rem;
+}
+
+/* Info Items */
+.info-item {
+  transition: all 0.2s ease;
+  border: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+.info-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Profile Photo */
+.supplier-photo-container {
+  transition: all 0.3s ease;
+  border: 1px dashed rgba(13, 110, 253, 0.3);
+}
+
+.supplier-photo-container:hover {
+  border-color: rgba(13, 110, 253, 0.6);
+  background-color: rgba(13, 110, 253, 0.03);
+}
+
+/* Buttons */
+.btn {
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  transition: all 0.2s ease;
+}
+
+.btn-outline-primary {
+  border-width: 2px;
+}
+
+.btn-outline-primary:hover {
+  background-color: transparent;
+  border-color: #0d6efd;
+  color: #0d6efd;
+}
+
+/* Badges */
+.badge {
+  font-weight: 500;
+  padding: 0.35em 0.65em;
+}
+
+/* Loading Animation */
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.spinner-grow {
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+/* Alert Styles */
+.alert {
+  border-radius: 10px;
+  border-left: 4px solid;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+  .supplier-info-card {
+    margin-bottom: 1.5rem;
+  }
+  
+  .supplier-photo-container {
+    min-height: 200px;
+  }
+}
+
+@media (max-width: 768px) {
+  .supplier-view-container h2 {
+    font-size: 1.75rem;
+  }
+  
+  .card-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .card-header .btn {
+    margin-top: 0.75rem;
+    align-self: flex-end;
+  }
+}
+
+@media (max-width: 576px) {
+  .supplier-view-container {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+  
+  .supplier-view-container h2 {
+    font-size: 1.5rem;
+  }
+  
+  .info-item {
+    margin-bottom: 1rem;
+  }
+}
+
+/* Custom Scrollbar (for address cards if needed) */
+.address-details::-webkit-scrollbar {
+  width: 6px;
+}
+
+.address-details::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.address-details::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+.address-details::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Gradient Background Option (uncomment to use) */
+/*
+.supplier-info-card {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+*/
+
+/* Hover Effects for Address Cards */
+.address-card .btn-outline-primary {
+  transition: all 0.3s ease;
+}
+
+.address-card:hover .btn-outline-primary {
+  background-color: #0d6efd;
+  color: white;
+}
+
+/* Animation for Profile Photo Upload Button */
+@keyframes bounce {
+  0%, 100% { transform: translate(-10px, -10px) scale(1); }
+  50% { transform: translate(-10px, -15px) scale(1.05); }
+}
+
+.supplier-photo-container:hover .btn-primary {
+  animation: bounce 0.5s ease infinite;
+}

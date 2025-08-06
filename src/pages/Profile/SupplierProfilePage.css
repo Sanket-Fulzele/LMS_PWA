@@ -1,0 +1,128 @@
+/* src/components/SupplierProfile/SupplierProfilePage.css */
+
+/* Main container styling */
+.supplier-profile-container {
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+  padding: 2rem;
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+}
+
+/* Header styling */
+.supplier-profile-container h2 {
+  color: #2c3e50;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.supplier-profile-container .text-muted {
+  color: #7f8c8d !important;
+  font-size: 0.9rem;
+}
+
+/* Button enhancements */
+.supplier-profile-container .btn {
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border-radius: 6px;
+  padding: 0.5rem 1.25rem;
+}
+
+.supplier-profile-container .btn-primary {
+  background-color: #3498db;
+  border-color: #3498db;
+}
+
+.supplier-profile-container .btn-primary:hover {
+  background-color: #2980b9;
+  border-color: #2980b9;
+  transform: translateY(-1px);
+}
+
+.supplier-profile-container .btn-success {
+  background-color: #2ecc71;
+  border-color: #2ecc71;
+}
+
+.supplier-profile-container .btn-success:hover {
+  background-color: #27ae60;
+  border-color: #27ae60;
+  transform: translateY(-1px);
+}
+
+.supplier-profile-container .btn-outline-primary {
+  color: #3498db;
+  border-color: #3498db;
+}
+
+.supplier-profile-container .btn-outline-primary:hover {
+  background-color: #3498db;
+  color: white;
+}
+
+/* Toast notifications */
+.Toast {
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.Toast.bg-success {
+  background-color: #2ecc71 !important;
+}
+
+.Toast.bg-danger {
+  background-color: #e74c3c !important;
+}
+
+.Toast-body {
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+}
+
+/* Loading spinner animation */
+@keyframes pulse {
+  0% { opacity: 0.6; }
+  50% { opacity: 1; }
+  100% { opacity: 0.6; }
+}
+
+.spinner-border {
+  animation: pulse 1.5s infinite ease-in-out;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .supplier-profile-container {
+    padding: 1.5rem;
+  }
+  
+  .supplier-profile-container .btn {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+  
+  .supplier-profile-container .d-flex.justify-content-end {
+    justify-content: flex-start !important;
+    margin-top: 1rem;
+  }
+}
+
+/* Card-like effect for the profile component */
+.profile-card {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  margin-bottom: 1.5rem;
+  border: 1px solid #e0e0e0;
+}
+
+/* Section divider */
+.section-divider {
+  border-top: 1px solid #eee;
+  margin: 1.5rem 0;
+}

@@ -1,0 +1,49 @@
+.bg-primary {
+    background-color: #0d6efd !important;
+}
+
+.bg-success-light {
+    background-color: #f0fdf4;
+}
+
+.text-success-dark {
+    color: #166534;
+}
+@media (min-width: 1200px) {
+  .col-xl-10 {
+    flex: 0 0 auto;
+    width: 100% !important;
+  }
+}
+.form-control, .form-select {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    /* height: calc(3.5rem + 2px); */
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+
+
+.card {
+    transition: all 0.3s ease;
+}
+
+/* .card:hover {
+    box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.15) !important;
+} */
+@media (min-width: 1200px) {
+  .col-xl-8 {
+    flex: 0 0 auto;
+    width: 100% !important;
+  }
+}
+@media (min-width: 992px) {
+  .col-lg-10 {
+    flex: 0 0 auto;
+    width: 100% !important;
+  }
+}

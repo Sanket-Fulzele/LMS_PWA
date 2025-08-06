@@ -1,0 +1,81 @@
+.supplier-view-container {
+  max-width: 1200px;
+}
+
+.back-button {
+  transition: all 0.3s ease;
+  border: 1px solid #dee2e6;
+}
+
+.back-button:hover {
+  background-color: #f8f9fa;
+  transform: translateX(-3px);
+}
+
+.supplier-avatar {
+  width: 60px;
+  height: 60px;
+}
+
+.status-badge {
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+}
+
+.edit-button {
+  transition: all 0.2s ease;
+}
+
+.edit-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.supplier-info-card {
+  border-left: 4px solid #0d6efd;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.info-item:last-child {
+  border-bottom: none;
+}
+
+.address-card {
+  transition: all 0.3s ease;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.address-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.address-icon {
+  background-color: rgba(13, 110, 253, 0.1);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.address-details {
+  background-color: #f8f9fa;
+  padding: 1.25rem;
+  border-radius: 0.5rem;
+}
+
+.supplier-photo-container {
+  transition: all 0.3s ease;
+}
+
+.supplier-photo-container:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}

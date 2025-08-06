@@ -1,0 +1,306 @@
+/* Main Container */
+.pickup-general-container {
+  background-color: #f8f9fa;
+  padding: 1rem;
+}
+
+/* table */
+.table-responsive-wrapper {
+  overflow-x: auto;
+  overflow-y: auto;
+  max-height: 500px;
+  max-width: 100%;
+}
+
+.scrollable-table {
+  max-height: 400px;
+  overflow-y: auto;
+  overflow-x: auto;
+}
+
+.pickup-table-body td {
+  padding: 4px 8px;
+}
+
+/* Card Styles */
+.driver-table-card {
+  border-radius: 0.5rem;
+  overflow: hidden;
+  border: 1px solid #e0e0e0;
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.driver-table-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.driver-table-card .card-header {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  background-color: #ffffff;
+}
+
+.driver-table-card .card-header h5 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Table Styles */
+.driver-table {
+  margin-bottom: 0;
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.driver-table th {
+  font-weight: 600;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #6c757d;
+  background-color: #f8f9fa;
+  white-space: nowrap;
+  padding: 0.75rem;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.driver-table td {
+  padding: 0.5rem;
+  vertical-align: middle;
+  border-top: 1px solid rgba(0, 0, 0, 0.03);
+  font-size: 0.85rem;
+  color: #495057;
+}
+
+.driver-table tr:hover td {
+  background-color: rgba(0, 123, 255, 0.03);
+}
+
+/* Badge Styles */
+.status-badge {
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 0.35em 0.65em;
+  border-radius: 4px;
+}
+
+.badge {
+  font-weight: 500;
+  padding: 0.5em 0.75em;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.badge.bg-info {
+  background-color: #17a2b8 !important;
+}
+
+.badge.bg-primary {
+  background-color: #007bff !important;
+}
+
+.badge.bg-warning {
+  background-color: #ffc107 !important;
+  color: #212529 !important;
+}
+
+.badge.bg-success {
+  background-color: #28a745 !important;
+}
+
+/* Empty State */
+.empty-state {
+  padding: 2rem;
+  text-align: center;
+  background-color: #f8f9fa;
+}
+
+.empty-state svg {
+  opacity: 0.5;
+  margin-bottom: 1rem;
+}
+
+.empty-state h5 {
+  font-size: 1.1rem;
+  color: #6c757d;
+  margin-bottom: 0.5rem;
+}
+
+/* Modal Styles */
+.assignment-modal .modal-header {
+  border-bottom: none;
+  padding-bottom: 0;
+  padding: 1rem 1.5rem;
+}
+
+.assignment-modal .modal-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.assignment-modal .modal-body {
+  padding: 1.5rem;
+}
+
+.assignment-modal .form-label {
+  font-weight: 500;
+  color: #495057;
+  margin-bottom: 0.5rem;
+}
+
+.assignment-modal .form-select {
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  border: 1px solid #ced4da;
+}
+
+.assignment-modal .modal-footer {
+  border-top: none;
+  padding: 0.75rem 1.5rem;
+  background-color: #f8f9fa;
+}
+
+/* For Chrome, Edge, Safari */
+.table-responsive,
+.table-responsive-wrapper {
+  scrollbar-width: thin; /* For Firefox */
+  scrollbar-color: #c1c1c1 #f1f1f1; /* For Firefox */
+}
+
+.table-responsive::-webkit-scrollbar,
+.table-responsive-wrapper::-webkit-scrollbar {
+  height: 6px; /* horizontal scrollbar height */
+  width: 6px; /* vertical scrollbar width */
+}
+
+.table-responsive::-webkit-scrollbar-track,
+.table-responsive-wrapper::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb,
+.table-responsive-wrapper::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb:hover,
+.table-responsive-wrapper::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1199.98px) {
+  .driver-table th,
+  .driver-table td {
+    padding: 0.6rem;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .driver-table-card {
+    margin-bottom: 1.5rem;
+  }
+
+  .driver-table th,
+  .driver-table td {
+    padding: 0.5rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .pickup-general-container {
+    padding: 0.5rem;
+  }
+
+  .driver-table th,
+  .driver-table td {
+    padding: 0.4rem;
+    font-size: 0.75rem;
+  }
+
+  .driver-table th:nth-child(n + 4),
+  .driver-table td:nth-child(n + 4) {
+    display: none;
+  }
+
+  .assignment-modal .modal-body {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .driver-table th,
+  .driver-table td {
+    padding: 0.3rem;
+    font-size: 0.7rem;
+  }
+
+  .badge {
+    padding: 0.3em 0.5em;
+    font-size: 0.65rem;
+  }
+
+  .empty-state {
+    padding: 1rem;
+  }
+
+  .empty-state svg {
+    width: 32px;
+    height: 32px;
+  }
+
+  .empty-state h5 {
+    font-size: 0.9rem;
+  }
+}
+
+/* Scrollbar Styles (for table containers) */
+.table-responsive {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.table-responsive::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+
+.table-responsive::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Animation for loading spinner */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spinner-border {
+  animation: spin 0.75s linear infinite;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-width: 0.2em;
+}

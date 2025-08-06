@@ -1,0 +1,161 @@
+.nf-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f6f8fc, #e9ecf3);
+  padding: 1.5rem;
+  font-family: 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.nf-card {
+  background: #fff;
+  width: 100%;
+  max-width: 480px;
+  padding: 2.5rem;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  text-align: center;
+  animation: fadeIn 0.5s ease-out;
+}
+
+.nf-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.nf-icon {
+  font-size: 3.5rem;
+  color: #ff6b6b;
+  margin-bottom: 0.5rem;
+}
+
+.nf-code {
+  font-size: 4.5rem;
+  font-weight: 700;
+  color: #2b2d42;
+  margin: 0;
+}
+
+.nf-title {
+  font-size: 1.7rem;
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+  color: #2b2d42;
+}
+
+.nf-message {
+  color: #6c757d;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  padding: 0 0.5rem;
+}
+
+/* Actions */
+.nf-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.nf-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.7rem 1.4rem;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  border: none;
+}
+
+.nf-btn-icon {
+  margin-right: 0.4rem;
+  font-size: 1.2rem;
+}
+
+.nf-primary {
+  background-color: #4361ee;
+  color: #fff;
+  border: 2px solid #4361ee;
+}
+
+.nf-primary:hover {
+  background-color: #3a56d4;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(67, 97, 238, 0.2);
+}
+
+.nf-secondary {
+  background: #fff;
+  color: #4361ee;
+  border: 2px solid #dee2e6;
+}
+
+.nf-secondary:hover {
+  background: #f8f9fa;
+  border-color: #ced4da;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* Footer */
+.nf-footer {
+  font-size: 0.9rem;
+  color: #adb5bd;
+}
+
+.nf-footer a {
+  color: #4361ee;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nf-footer a:hover {
+  text-decoration: underline;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (min-width: 600px) {
+  .nf-actions {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .nf-btn {
+    flex: 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .nf-card {
+    padding: 2rem 1.3rem;
+  }
+
+  .nf-code {
+    font-size: 3.8rem;
+  }
+
+  .nf-title {
+    font-size: 1.4rem;
+  }
+}

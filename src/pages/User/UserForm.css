@@ -1,0 +1,281 @@
+/* Base Styles */
+.user-form-container {
+  max-width: 100%;
+  padding-bottom: 80px;
+}
+
+/* Card Styles */
+.user-form-card {
+  transition: all 0.3s ease;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.user-form-header {
+  padding: 1.5rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.form-icon {
+  width: 56px;
+  height: 56px;
+  background-color: rgba(13, 110, 253, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Form Controls */
+.form-control-lg {
+  min-height: 56px;
+  padding: 1rem 1.25rem;
+}
+
+.form-control:focus {
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.15);
+}
+
+/* Role Cards */
+.role-card {
+  border: 1px solid #dee2e6;
+  border-radius: 0.5rem;
+  padding: 1.25rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.role-card:hover {
+  border-color: #0d6efd;
+  box-shadow: 0 4px 12px rgba(13, 110, 253, 0.1);
+}
+
+.role-card.active {
+  border-color: #0d6efd;
+  background-color: rgba(13, 110, 253, 0.05);
+}
+
+.role-icon {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.role-title {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  color: #212529;
+}
+
+.role-description {
+  font-size: 0.875rem;
+  color: #6c757d;
+  margin-bottom: 1.5rem;
+}
+
+.role-checkbox {
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+}
+
+.empty-checkbox {
+  width: 20px;
+  height: 20px;
+  /* border: 2px solid #dee2e6; */
+  border: 2px solid #5f6062;
+  border-radius: 50%;
+}
+
+/* Status Section */
+.status-section {
+  background-color: rgba(248, 249, 250, 0.8);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.status-toggle {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.status-toggle:hover {
+  opacity: 0.8;
+}
+
+.status-badge {
+  font-size: 0.75rem;
+  padding: 0.35em 0.65em;
+  letter-spacing: 0.5px;
+}
+
+/* Form Actions */
+.form-actions {
+  margin-top: 2rem;
+}
+
+.action-button {
+  min-width: 120px;
+  transition: all 0.3s ease;
+}
+
+.save-button {
+  position: relative;
+  overflow: hidden;
+}
+
+.save-button::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 5px;
+  height: 5px;
+  background: rgba(255, 255, 255, 0.5);
+  opacity: 0;
+  border-radius: 100%;
+  transform: scale(1, 1) translate(-50%, -50%);
+  transform-origin: 50% 50%;
+}
+
+.save-button:focus:not(:active)::after {
+  animation: ripple 1s ease-out;
+}
+
+@keyframes ripple {
+  0% {
+    transform: scale(0, 0);
+    opacity: 0.5;
+  }
+  100% {
+    transform: scale(20, 20);
+    opacity: 0;
+  }
+}
+
+/* Help Card */
+.help-card {
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.help-card-header {
+  background-color: #f8f9fa;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.guidelines-list {
+  padding-left: 1.5rem;
+}
+
+.guidelines-list li {
+  margin-bottom: 0.5rem;
+  color: #495057;
+  /* color: black; */
+}
+
+/* Animations */
+.animate-fade-in {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.form-custom-input {
+  box-shadow: none !important;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .user-form-header {
+    padding: 1rem;
+  }
+
+  .form-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .role-card {
+    padding: 1rem;
+  }
+
+  .status-toggle {
+    margin-top: 1rem;
+  }
+
+  .form-actions {
+    flex-direction: column;
+    gap: 1rem !important;
+  }
+
+  .action-button {
+    width: 100%;
+  }
+}
+
+/* Dark mode support */
+
+/* @media (prefers-color-scheme: dark) { */
+  /* .user-form-card,
+  .help-card {
+    background-color: #2c2c2c;
+    border-color: #444;
+  }
+
+  .user-form-header,
+  .help-card-header {
+    background-color: #e3e3e3 !important;
+    border-color: #444 !important;
+  }
+
+  .text-dark {
+    color: #f8f9fa !important;
+  }
+
+  .text-muted {
+    color: #aaa !important;
+  } */
+
+  /* .role-card { */
+    /* background-color: #cac7c7; */
+    /* background-color: #f3f0f0; */
+    /* border-color: #444; */
+  /* } */
+
+  /* .role-card.active {
+    background-color: rgba(13, 110, 253, 0.15);
+  }
+
+  .status-section {
+    background-color: #3a3a3a;
+    border-color: #444;
+  } */
+
+  /* .guidelines-list li { */
+    /* color: #ddd; */
+    /* color: #000000; */
+  /* } */
+
+  /* .form-control,
+  .form-select {
+    background-color: #3a3a3a;
+    border-color: #444;
+    color: #f8f9fa;
+  }
+
+  .form-control:focus {
+    background-color: #3a3a3a;
+    color: #f8f9fa;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+  } */
+/* } */

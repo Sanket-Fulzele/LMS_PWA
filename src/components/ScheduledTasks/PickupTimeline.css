@@ -1,0 +1,109 @@
+/* Card styling */
+.timeline-card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Timeline vertical line: green up to last active, gray after */
+.order-timeline {
+  position: relative;
+  margin-left: 56px;
+  padding-left: 0;
+  border: none;
+  max-width: 420px;
+}
+
+.timeline-vertical-line {
+  position: absolute;
+  left: -18px;
+  top: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    #28a745 0%,
+    #28a745 var(--active-percent, 100%),
+    #e0e0e0 var(--active-percent, 100%),
+    #e0e0e0 100%
+  );
+  border-radius: 2px;
+  z-index: 0;
+}
+
+/* Timeline step */
+.timeline-step {
+  position: relative;
+  padding-left: 40px;
+  margin-bottom: 36px;
+  min-height: 36px;
+  z-index: 1;
+}
+
+.timeline-step:last-child {
+  margin-bottom: 0;
+}
+
+/* Timeline marker (circle) */
+.timeline-marker {
+  position: absolute;
+  left: -28px;
+  top: 2px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 3px solid #e0e0e0;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  font-size: 16px;
+  transition: border 0.2s, background 0.2s;
+}
+
+.timeline-step.completed .timeline-marker {
+  background: #28a745;
+  border-color: #28a745;
+  color: #fff;
+}
+
+.timeline-step.current .timeline-marker {
+  background: #fff;
+  border-color: #28a745;
+  color: #28a745;
+}
+
+.timeline-step.upcoming .timeline-marker {
+  background: #fff;
+  border-color: #e0e0e0;
+  color: #adb5bd;
+}
+
+/* Timeline icon (calendar) */
+.timeline-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  color: inherit;
+}
+
+/* Step text */
+.timeline-step strong {
+  color: #222;
+  font-weight: 500;
+  font-size: 1.1rem;
+}
+
+.timeline-step .timeline-date {
+  color: #888;
+  font-size: 0.95rem;
+  margin-bottom: 2px;
+}
+
+.timeline-step .timeline-comment {
+  color: #444;
+  font-size: 1rem;
+  margin-top: 2px;
+}

@@ -1,0 +1,62 @@
+/* Add these styles to your UserEdit.css file */
+
+/* General styles */
+.back-button {
+  transition: all 0.2s ease;
+}
+
+.back-button:hover {
+  transform: translateX(-3px);
+}
+
+/* Card styles */
+.card {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+
+
+/* Form control styles */
+.form-control:focus {
+  box-shadow: none;
+  border-color: var(--bs-primary);
+}
+
+/* Role card hover effect */
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.hover-shadow:hover {
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.05);
+}
+
+.transition-all {
+  transition: all 0.2s ease;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .card-header {
+    padding: 1.5rem 1rem;
+  }
+  
+  .card-body {
+    padding: 1.5rem;
+  }
+  
+  .form-actions .btn {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+}
+
+/* Status toggle animation */
+.status-toggle {
+  transition: transform 0.2s ease;
+}
+
+.status-toggle:hover {
+  transform: scale(1.05);
+}

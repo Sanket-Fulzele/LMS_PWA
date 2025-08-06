@@ -1,0 +1,101 @@
+/* VehicleForm.css */
+/* .vehicle-form-container {
+  max-width: 1200px;
+} */
+
+.back-button {
+  transition: all 0.2s ease;
+  text-decoration: none;
+  font-weight: 500;
+  padding-left: 0;
+}
+
+.back-button:hover {
+  color: #0d6efd !important;
+  transform: translateX(-3px);
+}
+
+.vehicle-form-card {
+  border-radius: 12px;
+  overflow: hidden;
+  border: none;
+}
+
+.vehicle-form-header {
+  /* background: linear-gradient(135deg, #0d6efd 0%, #0b5ed7 100%); */
+  color: white;
+  padding: 1.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.header-content {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.vehicle-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.status-badge {
+  margin-left: auto;
+  font-size: 0.75rem;
+  padding: 0.35em 0.65em;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.form-control-lg {
+  padding: 1rem;
+  border-width: 2px;
+}
+
+.status-section {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+
+.status-switch .form-check-input {
+  width: 3rem;
+  height: 1.5rem;
+}
+
+.status-switch .form-check-input:checked {
+  background-color: #198754;
+  border-color: #198754;
+}
+
+.form-actions {
+  margin-top: 1rem;
+}
+
+.save-button {
+  min-width: 180px;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .header-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  
+  .status-badge {
+    margin-left: 0;
+  }
+  
+  .form-actions .btn {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+}

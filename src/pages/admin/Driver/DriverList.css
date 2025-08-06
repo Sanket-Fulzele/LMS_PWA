@@ -1,0 +1,159 @@
+/* DriverList.css */
+/* .driver-list-container {
+  max-width: 1400px;
+} */
+
+.add-driver-btn {
+  min-width: 180px;
+  font-weight: 500;
+}
+
+.driver-table-card {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.driver-table {
+  margin-bottom: 0;
+}
+
+.driver-table thead th {
+  background-color: #f8f9fa;
+  border-bottom-width: 1px;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.5px;
+  color: #6c757d;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.driver-row td {
+  vertical-align: middle;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #f1f3f5;
+}
+
+.driver-row:last-child td {
+  border-bottom: none;
+}
+
+.driver-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: #f1f3f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6c757d;
+}
+
+.license-badge {
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.vehicle-badge {
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+}
+
+.status-badge {
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  padding: 0.35em 0.65em;
+}
+
+.action-btn {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.action-btn:hover {
+  transform: translateY(-2px);
+}
+
+.empty-state {
+  background-color: #f8fafc;
+  border-radius: 0 0 12px 12px;
+}
+
+/* Pagination styles */
+.pagination .page-item.active .page-link {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+}
+
+.pagination .page-link {
+  color: #495057;
+  min-width: 38px;
+  text-align: center;
+  border-radius: 8px !important;
+  margin: 0 2px;
+}
+/* Input and select */ 
+.custom-input-group:focus-within {
+  border: 2px solid #007bff; 
+  border-radius: 6px;
+}
+
+.custom-input-group:focus-within .form-control,
+.custom-input-group:focus-within .form-select,
+.custom-input-group:focus-within .input-group-text {
+  box-shadow: none !important;
+  border-color: transparent !important;
+}
+
+
+@media (min-width: 1200px) {
+  .col-xl-10 {
+    flex: 0 0 auto;
+    width: 100%;
+  }
+}
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .driver-table thead {
+    display: none;
+  }
+
+  .driver-table tbody tr {
+    display: block;
+    margin-bottom: 1rem;
+    border: 1px solid #f1f3f5;
+    border-radius: 8px;
+  }
+
+  .driver-table tbody td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #f1f3f5;
+  }
+
+  .driver-table tbody td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #6c757d;
+    margin-right: 1rem;
+  }
+
+  .driver-table tbody td:last-child {
+    border-bottom: none;
+  }
+
+  .action-buttons {
+    justify-content: center !important;
+  }
+}
